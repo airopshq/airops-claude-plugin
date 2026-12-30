@@ -1,6 +1,9 @@
 # AirOps Content Marketing Plugin
 
-A Claude Code plugin that turns AI into a brand-aware content marketing partner.
+A Claude Code plugin for writing and refreshing pages in your brand’s voice, with data on what AI cites.
+
+AirOps is paid media for AI search: paid media for agents. This plugin covers one part of that: the pages on your own site.
+
 Playbooks as skills, subagents for writing and validation, and the AirOps MCP
 for live brand context and AEO data.
 
